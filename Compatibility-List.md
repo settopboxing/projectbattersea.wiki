@@ -19,6 +19,7 @@
 | Mfgr      | Model              | Firmware | Vid | Aud | Time | EPG | Date |
 |-----------|--------------------|----------|-----|-----|-----|------|------|
 | Pace      | DiTV-2000          | NTL CR3  | Y   | N   | Y    | P** | [05 Sep 21](https://github.com/settopboxing/projectbattersea/wiki/Pace-DiTV-2000-(NTL)) |
+| Pace      | Di4000-N           | Virgin 3_8_46_P03N_P_PonKL_P4000_R_ (21 Apr 2011) | N | N | N | N | 05 Sep 21 |
 | Samsung   | SMT-2100C          | Virgin ??? | Y   | U   | Y    | Y*  | [05 Sep 21](https://github.com/settopboxing/projectbattersea/wiki/Samsung-SMT-2100C-(NTL)) |
 
 ## Telewest
