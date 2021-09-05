@@ -54,4 +54,5 @@ Values for Vid(eo) and Aud(io) are Y (Yes: stable), N (No: not working), and U (
 Values for EPG are Y (Yes: complete), N (No: no EPG data), and P (Partial: Some EPG data is present but is not complete).
 
 \* NTL/Virgin cable receivers currently do not display the first channel in the EPG. This is a known compatibility bug which is a work in progress.
+
 \** NTL/early Virgin cable receivers do not assign channel numbers given, instead assigning sequential numbers starting from 1.
