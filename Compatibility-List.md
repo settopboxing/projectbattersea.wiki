@@ -12,8 +12,8 @@
 | NTL              | Pace               | DiTV-2000          | NTL CR3     | Y   | N   | Y    | P   | [05 Sep 21](https://github.com/settopboxing/projectbattersea/wiki/Pace-DiTV-2000-(NTL)) |
 | NTL              | Samsung            | SMT-2100C          | Virgin ???  | Y   | U   | Y    | Y*  | [05 Sep 21](https://github.com/settopboxing/projectbattersea/wiki/Samsung-SMT-2100C-(NTL)) |
 | Telewest         | Pace               | Di-1000T            | Virgin P1.3_6_12_KNOW_P13 | U   | N   | Y    | P   | 05 Sep 21 |
-| Unbranded        | Scientific Atlanta | 8300DVB "TV Drive" | ???      | Y   | Y   | Y    | ?   | 04 Sep 21 |
-| Virgin           | Samsung            | SMT-2110C "V-Box"  | ???      | Y   | N   | Y    | Y   | 04 Sep 21 |
+| Unbranded        | Scientific Atlanta | 8300DVB&nbsp; "TV Drive" | ???      | Y   | Y   | Y    | ?   | 04 Sep 21 |
+| Virgin           | Samsung            | SMT-2110C&nbsp; "V-Box"  | ???      | Y   | N   | Y    | Y   | 04 Sep 21 |
 
 # DVB-S
 
