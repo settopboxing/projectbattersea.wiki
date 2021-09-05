@@ -1,4 +1,4 @@
-* Notes:
+# Notes:
 
 _generic_descriptor tag="0xCA"_ relates to display of a channel in the EPG. It contains a variable number of bytes and appears to have a minimum length of 9 bytes. The format, at this point, is understood to be:
 
