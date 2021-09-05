@@ -16,27 +16,29 @@
 
 ## NTL 
 
-| Mfgr               | Model              | Firmware | Vid | Aud | Time | EPG | Date      |
-|-----------|--------------------|--------------------|----------|-----|-----|------|-----|-----------|
-| Pace               | DiTV-2000          | NTL CR3     | Y   | N   | Y    | P   | [05 Sep 21](https://github.com/settopboxing/projectbattersea/wiki/Pace-DiTV-2000-(NTL)) |
-| Samsung            | SMT-2100C          | Virgin ???  | Y   | U   | Y    | Y*  | [05 Sep 21](https://github.com/settopboxing/projectbattersea/wiki/Samsung-SMT-2100C-(NTL)) |
+| Mfgr      | Model              | Firmware | Vid | Aud | Time | EPG | Date |
+|-----------|--------------------|----------|-----|-----|-----|------|------|
+| Pace      | DiTV-2000          | NTL CR3  | Y   | N   | Y    | P   | [05 Sep 21](https://github.com/settopboxing/projectbattersea/wiki/Pace-DiTV-2000-(NTL)) |
+| Samsung   | SMT-2100C          | Virgin ??? | Y   | U   | Y    | Y*  | [05 Sep 21](https://github.com/settopboxing/projectbattersea/wiki/Samsung-SMT-2100C-(NTL)) |
 
 ## Telewest
 
-| Mfgr      | Model              | Firmware | Vid | Aud | Time | EPG | Date      |
-|-----------|--------------------|--------------------|----------|-----|-----|------|-----|-----------|
+| Mfgr      | Model              | Firmware | Vid | Aud | Time | EPG | Date |
+|-----------|--------------------|----------|-----|-----|-----|------|------|
 | Pace      | Di1000T            | Virgin P1.3_6_12_KNOW_P13 | U   | N   | Y    | P   | 05 Sep 21 |
 | Pace      | Di2000T            | Virgin 3_8_47_P04N_P_KNOW_P2000_R_ (24 May 2011)| Y   | N   | Y    | P   | 05 Sep 21 |
 
 ## Virgin
 
-| Mfgr      | Model              | Firmware | Vid | Aud | Time | EPG | Date      |
-| Virgin           | Samsung            | SMT-2110C "V-Box"  | ???      | Y   | N   | Y    | Y   | 04 Sep 21 |
+| Mfgr      | Model              | Firmware | Vid | Aud | Time | EPG | Date |
+|-----------|--------------------|----------|-----|-----|-----|------|------|
+| Samsung   | SMT-2110C "V-Box"  | ???      | Y   | N   | Y    | Y   | 04 Sep 21 |
 
-## Other
+## Other/Unbadged
 
-| Mfgr      | Model              | Firmware | Vid | Aud | Time | EPG | Date      |
-| Unbranded        | Scientific Atlanta | 8300DVB "TV Drive" | ???      | Y   | Y   | Y    | ?   | 04 Sep 21 |
+| Mfgr      | Model              | Firmware | Vid | Aud | Time | EPG | Date |
+|-----------|--------------------|----------|-----|-----|-----|------|------|
+| Scientific Atlanta | 8300DVB "TV Drive" | ???      | Y   | Y   | Y    | ?   | 04 Sep 21 |
 
 # DVB-S
 
