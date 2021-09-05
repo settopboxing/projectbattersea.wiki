@@ -2,7 +2,7 @@
 
 | Service   | Manufacturer       | Model              | Firmware | Vid | Aud | Time | EPG | Date      |
 |-----------|--------------------|--------------------|----------|-----|-----|------|-----|-----------|
-| ONdigital | Pace               | DTR735             | ???      | Y   | S   | Y    | Y   | 04 Sep 21 |
+| ONdigital | Pace               | DTR735             | ???      | Y   | U   | Y    | Y   | 04 Sep 21 |
 
 # DVB-C
 
@@ -16,3 +16,9 @@
 | Service   | Manufacturer       | Model              | Firmware | Vid | Aud | Time | EPG | Date      |
 |-----------|--------------------|--------------------|----------|-----|-----|------|-----|-----------|
 |           |                    |                    |          |     |     |      |     |           |
+
+# Notes
+
+If available, click the firmware version number to view screenshots.
+
+Values for Vid(eo), Aud(io), Time, and EPG are Y (Yes: stable), N (No: not working), and U (Unstable: works but with frame drops or skips).
