@@ -4,8 +4,9 @@ virgin-samsung
 
 # Notes
 
-EPG data is time-offset and only appears in now/next bar.
-Video is working, audio is silent.
+* Video is working, audio is silent
+* EPG data is time-offset and only appears in now/next bar
+* EPG genre data used in Virgin profile does not function
 
 # Screenshots
 
