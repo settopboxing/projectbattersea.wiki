@@ -7,3 +7,5 @@ _generic_descriptor tag="0xCA"_ relates to display of a channel in the EPG. It c
 * N bytes: Channel name (ASCII encoded channel name of the length specified in the previous byte, eg: "BBC One", to be displayed on info panes and EPG mini TV)
 * 1 byte: Channel genre (specifies the EPG category the channel belongs to, eg: Children's (0x05) or Music (0x08))
 * 5 bytes: The purpose of these bytes is currently unknown
+
+This appears to function only on Virgin firmware.
