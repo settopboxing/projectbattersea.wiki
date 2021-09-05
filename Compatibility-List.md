@@ -1,26 +1,48 @@
 # DVB-T
 
-| Badge | Mfgr       | Model              | Firmware | Vid | Aud | Time | EPG | Date      |
-|-----------|--------------------|--------------------|----------|-----|-----|------|-----|-----------|
-| ONdigital | Pace               | DTR735             | ???      | Y   | U   | Y    | Y   | 04 Sep 21 |
+## ONdigital
+
+| Mfgr               | Model              | Firmware | Vid | Aud | Time | EPG | Date      |
+|--------------------|--------------------|----------|-----|-----|------|-----|-----------|
+| Pace               | DTR735             | ???      | Y   | U   | Y    | Y   | 04 Sep 21 |
 
 # DVB-C
 
-| Badge | Mfgr               | Model              | Firmware | Vid | Aud | Time | EPG | Date      |
+## Cable & Wireless
+
+| Mfgr               | Model              | Firmware | Vid | Aud | Time | EPG | Date      |
+|--------------------|--------------------|----------|-----|-----|------|-----|-----------|
+| Pace               | DiTV-1000          | NTL CR1      | Y   | N   | Y    | P   | [05 Sep 21](https://github.com/settopboxing/projectbattersea/wiki/Pace-DiTV-1000-(NTL)) |
+
+## NTL 
+
+| Mfgr               | Model              | Firmware | Vid | Aud | Time | EPG | Date      |
 |-----------|--------------------|--------------------|----------|-----|-----|------|-----|-----------|
-| Cable & Wireless | Pace               | DiTV-1000          | NTL CR1      | Y   | N   | Y    | P   | [05 Sep 21](https://github.com/settopboxing/projectbattersea/wiki/Pace-DiTV-1000-(NTL)) |
-| NTL              | Pace               | DiTV-2000          | NTL CR3     | Y   | N   | Y    | P   | [05 Sep 21](https://github.com/settopboxing/projectbattersea/wiki/Pace-DiTV-2000-(NTL)) |
-| NTL              | Samsung            | SMT-2100C          | Virgin ???  | Y   | U   | Y    | Y*  | [05 Sep 21](https://github.com/settopboxing/projectbattersea/wiki/Samsung-SMT-2100C-(NTL)) |
-| Telewest         | Pace               | Di1000T            | Virgin P1.3_6_12_KNOW_P13 | U   | N   | Y    | P   | 05 Sep 21 |
-| Telewest         | Pace               | Di2000T            | Virgin 3_8_47_P04N_P_KNOW_P2000_R_ | Y   | N   | Y    | P   | 05 Sep 21 |
-| Unbranded        | Scientific Atlanta | 8300DVB "TV Drive" | ???      | Y   | Y   | Y    | ?   | 04 Sep 21 |
+| Pace               | DiTV-2000          | NTL CR3     | Y   | N   | Y    | P   | [05 Sep 21](https://github.com/settopboxing/projectbattersea/wiki/Pace-DiTV-2000-(NTL)) |
+| Samsung            | SMT-2100C          | Virgin ???  | Y   | U   | Y    | Y*  | [05 Sep 21](https://github.com/settopboxing/projectbattersea/wiki/Samsung-SMT-2100C-(NTL)) |
+
+## Telewest
+
+| Mfgr      | Model              | Firmware | Vid | Aud | Time | EPG | Date      |
+|-----------|--------------------|--------------------|----------|-----|-----|------|-----|-----------|
+| Pace      | Di1000T            | Virgin P1.3_6_12_KNOW_P13 | U   | N   | Y    | P   | 05 Sep 21 |
+| Pace      | Di2000T            | Virgin 3_8_47_P04N_P_KNOW_P2000_R_ (24 May 2011)| Y   | N   | Y    | P   | 05 Sep 21 |
+
+## Virgin
+
+| Mfgr      | Model              | Firmware | Vid | Aud | Time | EPG | Date      |
 | Virgin           | Samsung            | SMT-2110C "V-Box"  | ???      | Y   | N   | Y    | Y   | 04 Sep 21 |
+
+## Other
+
+| Mfgr      | Model              | Firmware | Vid | Aud | Time | EPG | Date      |
+| Unbranded        | Scientific Atlanta | 8300DVB "TV Drive" | ???      | Y   | Y   | Y    | ?   | 04 Sep 21 |
 
 # DVB-S
 
-| Badge | Mfgr       | Model              | Firmware | Vid | Aud | Time | EPG | Date      |
-|-----------|--------------------|--------------------|----------|-----|-----|------|-----|-----------|
-|           |                    |                    |          |     |     |      |     |           |
+| Mfgr       | Model              | Firmware | Vid | Aud | Time | EPG | Date      |
+|------------|--------------------|----------|-----|-----|------|-----|-----------|
+|            |                    |                    |          |     |     |      |     |           |
 
 # Notes
 
