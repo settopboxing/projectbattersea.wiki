@@ -10,4 +10,4 @@ virgin-samsung
 
 # Screenshots
 
-![](https://settopbox.org/wp-content/uploads/cr1-01.png)
+![](https://settopbox.org/wp-content/uploads/cr1-01-new.png)
