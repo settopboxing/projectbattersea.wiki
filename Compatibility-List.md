@@ -27,6 +27,7 @@
 |-----------|--------------------|----------|-----|-----|-----|------|------|
 | Pace      | Di1000T            | Virgin P1.3_6_12_KNOW_P13 | U   | N   | Y    | P** | 05 Sep 21 |
 | Pace      | Di2000T            | Virgin 3_8_47_P04N_P_KNOW_P2000_R_ (24 May 2011)| Y   | N   | Y    | P   | 05 Sep 21 |
+| Pace      | Di-4000TC          | Virgin 3_8_46_P03N_P_KNOW_P4000_R_ (21 Apr 2011) | N   | N   | Y    | P** | 05 Sep 21 |
 
 ## Virgin
 
