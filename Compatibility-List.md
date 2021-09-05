@@ -21,4 +21,5 @@
 
 If available, click the firmware version number to view screenshots.
 
-Values for Vid(eo), Aud(io), Time, and EPG are Y (Yes: stable), N (No: not working), and U (Unstable: works but with frame drops or skips).
+Values for Vid(eo) and Aud(io) are Y (Yes: stable), N (No: not working), and U (Unstable: works but with frame drops or skips).
+Values for EPG are Y (Yes: complete), N (No: no EPG data), and P (Partial: Some EPG data is present but is not complete).
